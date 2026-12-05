@@ -168,7 +168,9 @@ KR: KBS N 스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?chann
 KR: KBS World,https://cdn4.skygo.mn/live/disk1/KBSWorld/HLSv3-FTA/KBSWorld.m3u8
 KR: KBS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
 KR: KBS1,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+KR: KBS1-02,http://141.164.53.195/live/get_channel.php?channel=kbs1
 KR: KBS2,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+KR: KBS2-02,http://141.164.53.195/live/get_channel.php?channel=kbs2
 KR: KBS2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
 KR: KBSKids,http://koreatv.dothome.co.kr/kbskids.php
 KR: KBSLife,http://koreatv.dothome.co.kr/kbslife.php
@@ -180,6 +182,7 @@ KR: LIFETIME,https://tving-live-o2-xcdn.tving.com/o2/v1/019d668fbfde153d78655338
 KR: MBC,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
 KR: MBC America,https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
 KR: MBC ON-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_on
+KR: MBC-02,http://141.164.53.195/live/get_channel.php?channel=mbc
 KR: MBC-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
 KR: MBC스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_sports
 KR: MBN,https://tving-live-o2-ktcdn.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE2NDQzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=i0VhKFCMUmRzosGxG85qXD8vf3uZAzI2SN586F11uDFBA~lEkSbkel1~so61Uk8PVeRxNBvVgdDGZ7PzQk~m1WdU-qDynLkt~0wp0UVcoqtnW8Wxazr4tnkJ-6JUCHGtIVOCJ0K7EW-DDt0-Y0HPUduMFiHrEXYWCVt1t1pMQWJxfuhfxrnVpFX0rPUZwgvJ88HPsWJau1wqXsJoRbNhSpb00aofa427HuE6WM~gZYl4C3X05CoNKpg8Ah13LS4QRpX2RDQ4HrBAhlgu~0nE0OHc1Mk-s4vnuIU-Ow4AAGMlwNUeWjm8sA1QPWjKWaAd-~LXyxoqmZLr0bb5JWtHgQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
@@ -200,6 +203,7 @@ KR: SBS PLUS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_
 KR: SBS Running Man,https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=runningman&channel_id=newid_164&mpf=9e4a746e-39af1962-883f7215&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=8a1e6d7d-4b6e85c1-a092d5c1-3c1e1f6d&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
 KR: SBS TV,http://1.238.115.18:9981/stream/channelid/1009800960?ticket=0C8267E41EEA0FD47699F01142A3CB9F24C8BD0B&profile=pass
 KR: SBS 뉴스,https://tving-live-o2-xcdn.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTY1MTYyNTIsInBhdGgiOiIvbzIifQ.x4VDKw_uov_fFosOGpf4FW9sRnQ6ungcOxZW_wolK3k
+KR: SBS-02,http://141.164.53.195/live/get_channel.php?channel=sbs
 KR: SBS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
 KR: SBS골프-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_golf
 KR: SBS스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_sports
