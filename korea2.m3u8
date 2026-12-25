@@ -1083,13 +1083,13 @@ http://restream-live.realiptv.to:8080/movie/1234567/7654321/819829.mp4
 http://wickediptv.live/movie/Randall123/Randall321/237315.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The SpongeBob SquarePants Movie: Rehydrated (2022)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMGIzNjFiZWMtNzQ3MS00ODgwLTg0NDEtNDVlMzZkZTYwNjk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="The SpongeBob SquarePants  Collection",The SpongeBob SquarePants Movie: Rehydrated (2022)
 http://restream-live.realiptv.to:8080/movie/1234567/7654321/1170876.mp4
-#EXTINF:-1 tvg-id="SkySportsPlus.uk" tvg-name="UK: Sky Sports Cricket FHD (D)" group-title="UK | Sky Sports",UK: Sky Sports Cricket FHD (D)
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-name="UK: Sky Sports Cricket FHD (D)" group-title="UK | Sky Sports",UK: Sky Sports Cricket FHD (D)
 http://1tv41.icu:8080/live/8tFfDW/451664/45940.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1UHD.uk" tvg-name="UK: Sky Sports F1 FHD" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD
+#EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-name="UK: Sky Sports F1 FHD" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD
 http://1tv41.icu:8080/live/8tFfDW/451664/35244.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1UHD.uk" tvg-name="UK: Sky Sports F1 FHD (D)" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD (D)
+#EXTINF:-1 tvg-id="SkySportsPlus.uk" tvg-name="UK: Sky Sports F1 FHD (D)" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD (D)
 http://1tv41.icu:8080/live/8tFfDW/451664/53704.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1UHD.uk" tvg-name="UK: Sky Sports F1 FHD+" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD+
+#EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-name="UK: Sky Sports F1 FHD+" group-title="UK | Sky Sports",UK: Sky Sports F1 FHD+
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 #EXTINF:-1 tvg-id="SkySportsGolf.uk" tvg-name="UK: Sky Sports Golf FHD" group-title="UK | Sky Sports",UK: Sky Sports Golf FHD
 http://1tv41.icu:8080/live/8tFfDW/451664/35240.m3u8
@@ -1103,7 +1103,7 @@ http://1tv41.icu:8080/live/8tFfDW/451664/35241.m3u8
 http:\\170.83.16.50\ESPN\mpegts
 #EXTINF:-1 tvg-id="FoxDeportes.us" tvg-name="US: Fox Deportes" tvg-logo="https://www.foxdeportes.com/assets/images/banner.png" group-title="US | Fox Sports",US: Fox Deportes
 http://23.237.104.106:8080/USA_FOX_DEPORTES/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="FOX4K.us" tvg-name="US: Fox Soccer +" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Fox_Soccer_Plus_logo.svg/1280px-Fox_Soccer_Plus_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="US | Fox Sports",US: Fox Soccer +
+#EXTINF:-1 tvg-id="FoxSoccerPlus.us" tvg-name="US: Fox Soccer +" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Fox_Soccer_Plus_logo.svg/1280px-Fox_Soccer_Plus_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="US | Fox Sports",US: Fox Soccer +
 http://40.160.24.52/FOX_SOCCER_PLUS/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us" tvg-name="US: Fox Sports 1" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="US | Fox Sports",US: Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -1143,7 +1143,7 @@ http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
 http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/660922.ts
 #EXTINF:-1 tvg-id="HallmarkMysteryPacific.us" tvg-name="US: Hallmark Mystery" tvg-logo="https://logo.m3uassets.com/hallmarkmystery.png" group-title="US | MOVIES",US: Hallmark Mystery
 http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/2492.ts
-#EXTINF:-1 tvg-id="HBOBoxing.us" tvg-name="US: HBO +" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="US | MOVIES",US: HBO +
+#EXTINF:-1 tvg-id="HBO.us" tvg-name="US: HBO +" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="US | MOVIES",US: HBO +
 http://190.93.224.42/HBO-PLUS/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="US: HBO 2" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="US | MOVIES",US: HBO 2
 http://4.30.180.36:8420/hbo2/index.m3u8?token=test
@@ -1183,9 +1183,9 @@ http://40.160.24.52/EPIX_2/index.m3u8
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="US: Movie Hub Action" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/054/019/906/small/question-mark-with-shadow-effect-png.png" group-title="US | MOVIES",US: Movie Hub Action
 https://aka-live1050.delivery.roku.com/be8e0aad-9c0d-4b4d-ac10-d0c72bb6c7f3/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="ParamountMovieChannel.pluto" tvg-name="US: Paramount Movie Channel" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="US | MOVIES",US: Paramount Movie Channel
+#EXTINF:-1 tvg-id="" tvg-name="US: Paramount Movie Channel" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="US | MOVIES",US: Paramount Movie Channel
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
-#EXTINF:-1 tvg-id="Paramount+Picks.pluto" tvg-name="US: Paramount+ Picks" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="US | MOVIES",US: Paramount+ Picks
+#EXTINF:-1 tvg-id="" tvg-name="US: Paramount+ Picks" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="US | MOVIES",US: Paramount+ Picks
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
 #EXTINF:-1 tvg-id="Paramount+withShowtime.us" tvg-name="US: Showtime" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Showtime_1997.svg/revision/latest?cb=20230614133820" group-title="US | MOVIES",US: Showtime
 http://40.160.24.55/SHOWTIME/index.m3u8
@@ -1219,7 +1219,7 @@ http://v3tv.live/play/live.php?mac=00:1A:79:59:83:B5&stream=1776240&extension=m3
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="US: TCM" tvg-logo="https://logo.m3uassets.com/tcm.png" group-title="US | MOVIES",US: TCM
 http://107.167.16.138/tcmhd/index.m3u8?token=test
-#EXTINF:-1 tvg-id="ThrillvilleThrillbillies.ProspectLeague" tvg-name="US: Thrill" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Thrill_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="US | MOVIES",US: Thrill
+#EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="US: Thrill" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Thrill_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="US | MOVIES",US: Thrill
 http://136.239.173.10:6610/001/2/ch00000090990000001253/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq7M3KTlp1dzcZcVVxlNmQdytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001563&contentid=ch00000000000000001563&videoid=ch00000090990000001253&recommendtype=0&userid=1896007622720&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=8LJ3RRPRMVYXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="US: VH1 USA" tvg-logo="https://logo.m3uassets.com/vh1.png" group-title="US | MOVIES",US: VH1 USA
 http://4.30.180.36:8420/vh1/index.m3u8?token=test
@@ -1245,7 +1245,7 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://dash3.antik.sk/live/test_fightbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxDeportes.us" tvg-name="US: Fox Deportes" tvg-logo="https://logo.m3uassets.com/foxdeportes.png" group-title="US | SPORTS",US: Fox Deportes
 http://23.237.104.106:8080/USA_FOX_DEPORTES/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="FOX4K.us" tvg-name="US: Fox Soccer +" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Fox_Soccer_Plus_logo.svg/1280px-Fox_Soccer_Plus_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="US | SPORTS",US: Fox Soccer +
+#EXTINF:-1 tvg-id="FoxSoccerPlus.us" tvg-name="US: Fox Soccer +" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Fox_Soccer_Plus_logo.svg/1280px-Fox_Soccer_Plus_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="US | SPORTS",US: Fox Soccer +
 http://40.160.24.52/FOX_SOCCER_PLUS/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us" tvg-name="US: Fox Sports 1" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="US | SPORTS",US: Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -1273,7 +1273,7 @@ http://40.160.24.52/MSG_PLUS/index.m3u8
 http://178.23.88.55/MTV/index.m3u8
 #EXTINF:-1 tvg-id="MTV2.us" tvg-name="US: MTV 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/1280px-MTV_2021_%28brand_version%29.svg.png" group-title="US | SPORTS",US: MTV 2
 http://198.58.104.90:8989/mtv2/index.m3u8
-#EXTINF:-1 tvg-id="NBA01.dko" tvg-name="US: NBA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnukUjWgFK6ob_VaFitkMKcEuWV6V6Tcn6UA&s" group-title="US | SPORTS",US: NBA
+#EXTINF:-1 tvg-id="NBAtv.us" tvg-name="US: NBA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnukUjWgFK6ob_VaFitkMKcEuWV6V6Tcn6UA&s" group-title="US | SPORTS",US: NBA
 https://cdn1.ayitistream.com/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="US: NBA Draft" tvg-logo="https://images.seeklogo.com/logo-png/32/2/nba-draft-logo-png_seeklogo-329253.png" group-title="US | SPORTS",US: NBA Draft
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fb93dcd8-eaea-4a72-a9c7-78354a0572fe/3.m3u8
@@ -1283,7 +1283,7 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://stream.cammonitorplus.net/1785/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsCalifornia.us" tvg-name="US: NBC Sports California" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_dark_360w_270h.png" group-title="US | SPORTS",US: NBC Sports California
 http://stream.cammonitorplus.net/1795/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="NBC4K.us" tvg-name="US: NBC Sports NOW" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/NBC_Sports_Now_logo.svg/revision/latest?cb=20250814101947" group-title="US | SPORTS",US: NBC Sports NOW
+#EXTINF:-1 tvg-id="NBCSports4K.us" tvg-name="US: NBC Sports NOW" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/NBC_Sports_Now_logo.svg/revision/latest?cb=20250814101947" group-title="US | SPORTS",US: NBC Sports NOW
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="ONEChampionshipTV.us" tvg-name="US: ONE Championship" tvg-logo="https://image.xumo.com/v1/channels/channel/99951530/168x168.png?type=color_onBlack" group-title="US | SPORTS",US: ONE Championship
 https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId=99951530&ads.xumo_streamId=99951530&ads.channelId=99951530&ads.channelName=C15OneChampionship_us&ads.caid=C15OneChampionship&ads.csid=xumo_web_C15OneChampionship_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4403&ads.xumo_contentName=C15OneChampionship&ads.xumo_providerId=4403&ads.xumo_providerName=C15OneChampionship&ads._fw_ifa_type=&ads._fw_did=992a196b-8b58-4413-a93f-05765abfa9ed&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
